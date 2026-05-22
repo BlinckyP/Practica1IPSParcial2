@@ -7,7 +7,7 @@ public class TaskNotFoundException extends RuntimeException {
    *
    * @param id Task id
    */
-  publi TaskNotFoundException(Object id) {
+  public TaskNotFoundException(Object id) {
     super("Task not found with id: " + id);
   }
 }
